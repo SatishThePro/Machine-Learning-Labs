@@ -1,0 +1,13 @@
+MLP first linear layer:
+2 * 784 * 256 = 401408 FLOPs
+
+CNN first convolution:
+2 * 3 * 3 * 1 * 16 * 28 * 28 = 225792 FLOPs
+
+Attention QKV projections:
+2 * 16 * 64 * 3 * 64 = 393216 FLOPs
+
+Attention scores:
+2 * 16 * 16 * 64 = 32768 FLOPs
+
+THOP reports MACs. Multiplying by two provides an approximate FLOP count. Some transformer operations may not be counted by THOP.
