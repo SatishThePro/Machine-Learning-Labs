@@ -1,0 +1,24 @@
+dataset: adult
+version: 2
+seed: 42
+test_size: 0.3
+stratified: true
+imputation:
+  numeric: median
+  categorical: most_frequent
+clip_percentiles:
+- 1
+- 99
+duplicates: train only
+derived_features:
+- capital_net
+- hours_per_age
+positive_class: '>50K'
+processed_sha256: e9caed4fbf58afd343cc93920e2eea184064bfc92497f582d43a519ccce5133c
+python: 3.11.8
+sklearn: 1.5.2
+pandas: 2.2.3
+numpy: 1.26.4
+
+actual_source: UCI Adult repository
+openml_fallback: true
