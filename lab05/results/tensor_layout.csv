@@ -1,0 +1,3 @@
+layout,shape,dtype,stride,is_contiguous,operation,median_us,repetitions
+contiguous,"(512, 512)",torch.float64,"(512, 1)",True,sum(dim=1),368.6,100
+non_contiguous,"(512, 512)",torch.float64,"(1, 512)",False,sum(dim=1),349.75,100

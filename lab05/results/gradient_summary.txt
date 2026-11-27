@@ -1,0 +1,5 @@
+Max abs difference vs PyTorch: 0
+Max abs difference vs finite differences: 6.2712057769e-12
+Shared-node gradient: 8.0 (expected 8)
+Inactive ReLU gradient: 0.0 (expected 0)
+PASS

@@ -1,0 +1,5 @@
+batch,mode,median_us,repetitions
+1,eager,15.8,100
+1,traced,11.4,100
+128,eager,21.0,100
+128,traced,16.9,100

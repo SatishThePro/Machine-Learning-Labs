@@ -1,0 +1,4 @@
+Model input: shape=(128, 2), dtype=torch.float64, contiguous=True
+Model output: shape=(128, 1), dtype=torch.float64, contiguous=True
+{'layout': 'contiguous', 'shape': '(512, 512)', 'dtype': 'torch.float64', 'stride': '(512, 1)', 'is_contiguous': True, 'operation': 'sum(dim=1)', 'median_us': 368.6, 'repetitions': 100}
+{'layout': 'non_contiguous', 'shape': '(512, 512)', 'dtype': 'torch.float64', 'stride': '(1, 512)', 'is_contiguous': False, 'operation': 'sum(dim=1)', 'median_us': 349.75, 'repetitions': 100}
