@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/ML-Labs/lab06/results/mlruns/399672141556812199/3c27c2aa720549b983d8c96ba0450f31/artifacts
+end_time: 1796770968578
+entry_point_name: ''
+experiment_id: '399672141556812199'
+lifecycle_stage: active
+run_id: 3c27c2aa720549b983d8c96ba0450f31
+run_name: SGD_ReduceLROnPlateau
+run_uuid: 3c27c2aa720549b983d8c96ba0450f31
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796770820727
+status: 3
+tags: []
+user_id: satis

@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/ML-Labs/lab06/results/mlruns/399672141556812199/149d0b6ec68c44009240fde44b5695a8/artifacts
+end_time: 1796770820676
+entry_point_name: ''
+experiment_id: '399672141556812199'
+lifecycle_stage: active
+run_id: 149d0b6ec68c44009240fde44b5695a8
+run_name: SGD_CosineAnnealingLR
+run_uuid: 149d0b6ec68c44009240fde44b5695a8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796770672388
+status: 3
+tags: []
+user_id: satis

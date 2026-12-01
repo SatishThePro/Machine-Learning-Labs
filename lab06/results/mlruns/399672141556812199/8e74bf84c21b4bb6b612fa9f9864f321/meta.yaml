@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/ML-Labs/lab06/results/mlruns/399672141556812199/8e74bf84c21b4bb6b612fa9f9864f321/artifacts
+end_time: 1796771419946
+entry_point_name: ''
+experiment_id: '399672141556812199'
+lifecycle_stage: active
+run_id: 8e74bf84c21b4bb6b612fa9f9864f321
+run_name: Adam_ReduceLROnPlateau
+run_uuid: 8e74bf84c21b4bb6b612fa9f9864f321
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796771270204
+status: 3
+tags: []
+user_id: satis

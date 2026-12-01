@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/ML-Labs/lab06/results/mlruns/399672141556812199/db08bfb8deb04565a2283eb6622a473a/artifacts
+end_time: 1796771270157
+entry_point_name: ''
+experiment_id: '399672141556812199'
+lifecycle_stage: active
+run_id: db08bfb8deb04565a2283eb6622a473a
+run_name: Adam_CosineAnnealingLR
+run_uuid: db08bfb8deb04565a2283eb6622a473a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796771116992
+status: 3
+tags: []
+user_id: satis

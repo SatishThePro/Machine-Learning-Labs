@@ -1,0 +1,16 @@
+accumulation: 1
+adam_lr: 0.001
+batch_size: 64
+cpu_threads: 4
+device: auto
+epochs: 5
+gamma: 0.5
+momentum: 0.9
+num_workers: 0
+optimizer: Adam
+patience: 2
+scheduler: none
+seed: 42
+sgd_lr: 0.01
+step_size: 3
+worker_batches_per_repeat: 30

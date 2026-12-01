@@ -1,0 +1,10 @@
+{
+  "baseline_test_accuracy": 0.8937,
+  "baseline_test_loss": 0.29091490347385407,
+  "accumulation_final_accuracy_gap": 0.0,
+  "resume_max_accuracy_gap": 0.0,
+  "resume_max_training_loss_gap": 0.0,
+  "resume_max_parameter_difference": 0.0,
+  "resume_curves_match": true,
+  "accumulation_similar": true
+}

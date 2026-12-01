@@ -1,0 +1,22 @@
+﻿seed: 42
+device: auto
+cpu_threads: 4
+batch_size: 128
+num_workers: 0
+epochs: 5
+optimizer: Adam
+scheduler: none
+adam_lr: 0.001
+sgd_lr: 0.01
+momentum: 0.9
+step_size: 3
+gamma: 0.5
+patience: 2
+accumulation: 1
+worker_batches_per_repeat: 30
+worker_values: [0, 1, 2, 4, 8]
+batch_values: [32, 64, 128, 256, 512]
+schedulers: [StepLR, CosineAnnealingLR, ReduceLROnPlateau]
+optimizers: [SGD, Adam]
+student_name: Satish Thakur
+student_id: '78985'

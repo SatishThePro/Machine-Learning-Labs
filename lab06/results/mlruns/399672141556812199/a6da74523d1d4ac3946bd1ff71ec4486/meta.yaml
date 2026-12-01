@@ -1,0 +1,15 @@
+artifact_uri: file:///E:/ML-Labs/lab06/results/mlruns/399672141556812199/a6da74523d1d4ac3946bd1ff71ec4486/artifacts
+end_time: 1796770114150
+entry_point_name: ''
+experiment_id: '399672141556812199'
+lifecycle_stage: active
+run_id: a6da74523d1d4ac3946bd1ff71ec4486
+run_name: workers_2
+run_uuid: a6da74523d1d4ac3946bd1ff71ec4486
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796770114097
+status: 3
+tags: []
+user_id: satis
