@@ -1,0 +1,79 @@
+{
+  "backend": "fbgemm",
+  "manual_quantization": [
+    {
+      "bits": 8,
+      "scaling": "per-tensor",
+      "mse": 1.897259153338382e-06
+    },
+    {
+      "bits": 8,
+      "scaling": "per-channel",
+      "mse": 7.676960080971185e-07
+    },
+    {
+      "bits": 4,
+      "scaling": "per-tensor",
+      "mse": 0.0006446393672376871
+    },
+    {
+      "bits": 4,
+      "scaling": "per-channel",
+      "mse": 0.00024830910842865705
+    },
+    {
+      "bits": 2,
+      "scaling": "per-tensor",
+      "mse": 0.007727586664259434
+    },
+    {
+      "bits": 2,
+      "scaling": "per-channel",
+      "mse": 0.005851801950484514
+    }
+  ],
+  "variants": [
+    {
+      "variant": "baseline",
+      "accuracy_pct": 91.81,
+      "cpu_ms": 0.2905,
+      "MB": 4.106572
+    },
+    {
+      "variant": "pruned",
+      "accuracy_pct": 91.56,
+      "cpu_ms": 0.1591,
+      "MB": 2.042996
+    },
+    {
+      "variant": "distilled",
+      "accuracy_pct": 88.84,
+      "cpu_ms": 0.1364,
+      "MB": 0.426584
+    },
+    {
+      "variant": "dynamic",
+      "accuracy_pct": 91.85,
+      "cpu_ms": 0.36455000000000004,
+      "MB": 1.087474
+    },
+    {
+      "variant": "static",
+      "accuracy_pct": 91.82,
+      "cpu_ms": 0.22835,
+      "MB": 1.04157
+    },
+    {
+      "variant": "pruned+quant",
+      "accuracy_pct": 91.48,
+      "cpu_ms": 0.23145,
+      "MB": 0.525858
+    },
+    {
+      "variant": "distilled+quant",
+      "accuracy_pct": 88.66,
+      "cpu_ms": 0.197,
+      "MB": 0.116866
+    }
+  ]
+}

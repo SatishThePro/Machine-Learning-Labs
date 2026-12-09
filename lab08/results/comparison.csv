@@ -1,0 +1,8 @@
+variant,accuracy_pct,cpu_ms,MB
+baseline,91.81,0.2905,4.106572
+pruned,91.56,0.1591,2.042996
+distilled,88.84,0.1364,0.426584
+dynamic,91.85,0.36455000000000004,1.087474
+static,91.82,0.22835,1.04157
+pruned+quant,91.48,0.23145,0.525858
+distilled+quant,88.66,0.197,0.116866
