@@ -16,3 +16,12 @@ SHA256: e9caed4fbf58afd343cc93920e2eea184064bfc92497f582d43a519ccce5133c
 
 ## Dataset acquisition note
 The OpenML API returned a JSONDecodeError. Therefore, the original Adult dataset was downloaded directly from the official UCI repository. The expected dimensions of 48,842 rows and 15 columns were verified.
+
+## Dataset attribution
+Becker, B. & Kohavi, R. (1996). Adult [Dataset].
+UCI Machine Learning Repository.
+https://doi.org/10.24432/C5XW20
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+The dataset was reformatted and preprocessed for this laboratory assignment.
