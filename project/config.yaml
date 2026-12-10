@@ -1,0 +1,7 @@
+seed: 42
+train_size: 55000
+validation_size: 5000
+test_size: 10000
+normalization_mean: 0.2860
+normalization_std: 0.3530
+processed_sha256: c2d3fb273c484bb83f0792582e29e827141c1c0734572d5211dd2c67c5a48239

@@ -1,0 +1,51 @@
+test_index,true_label,predicted_label
+12,Sneaker,Sandal
+23,Ankle boot,Sandal
+25,Coat,Pullover
+40,Shirt,T-shirt/top
+42,Dress,T-shirt/top
+49,Pullover,Shirt
+51,Coat,Pullover
+66,Pullover,Dress
+68,Ankle boot,Sneaker
+98,Coat,Pullover
+103,Pullover,Shirt
+117,Shirt,Coat
+147,Shirt,Dress
+150,Coat,Dress
+153,Coat,Dress
+166,Coat,Pullover
+239,Coat,Pullover
+241,Shirt,Coat
+244,Shirt,Pullover
+248,Pullover,Shirt
+289,Coat,Dress
+312,Shirt,Bag
+313,Coat,Shirt
+316,Ankle boot,Sneaker
+325,Shirt,Pullover
+332,T-shirt/top,Dress
+344,Shirt,T-shirt/top
+361,Pullover,Shirt
+378,Coat,Dress
+381,T-shirt/top,Shirt
+382,Pullover,T-shirt/top
+396,Coat,Shirt
+404,Coat,Dress
+406,Shirt,Dress
+413,Pullover,Shirt
+441,Ankle boot,Sneaker
+444,Shirt,Coat
+457,Pullover,Coat
+460,Dress,T-shirt/top
+474,Shirt,T-shirt/top
+490,Dress,Shirt
+510,Coat,Pullover
+529,Bag,T-shirt/top
+531,T-shirt/top,Sandal
+541,Coat,Pullover
+565,Shirt,T-shirt/top
+569,Dress,Shirt
+572,Shirt,T-shirt/top
+581,Shirt,T-shirt/top
+585,Coat,Pullover

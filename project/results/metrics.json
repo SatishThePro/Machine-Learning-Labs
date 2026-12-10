@@ -1,0 +1,45 @@
+{
+  "model": "Lab 03 CNN FP32",
+  "parameters": 20490,
+  "provenance": {
+    "method": "fresh_training",
+    "device": "cuda",
+    "epochs": 5,
+    "batch_size": 128,
+    "optimizer": "Adam",
+    "lr": 0.001
+  },
+  "seed": 42,
+  "validation": {
+    "accuracy": 0.8966,
+    "loss": 0.28178442335128784,
+    "count": 5000
+  },
+  "test": {
+    "accuracy": 0.8994,
+    "loss": 0.28566136069297793,
+    "count": 10000
+  },
+  "median_end_to_end_cpu_ms": 0.19425,
+  "serialized_model_bytes": 84690,
+  "data_sha256": "c2d3fb273c484bb83f0792582e29e827141c1c0734572d5211dd2c67c5a48239",
+  "targets": {
+    "accuracy_min": 0.88,
+    "latency_ms_max": 50,
+    "size_bytes_max": 5000000
+  },
+  "checks": {
+    "accuracy": true,
+    "latency": true,
+    "size": true
+  },
+  "environment": {
+    "python": "3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "torch": "2.3.1+cu121",
+    "torchvision": "0.18.1+cu121",
+    "numpy": "1.26.4",
+    "cpu_threads": 1
+  }
+}

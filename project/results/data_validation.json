@@ -1,0 +1,102 @@
+{
+  "official_train": {
+    "shape": [
+      60000,
+      28,
+      28
+    ],
+    "dtype": "torch.uint8",
+    "label_shape": [
+      60000
+    ],
+    "pixel_min": 0,
+    "pixel_max": 255,
+    "class_counts": [
+      6000,
+      6000,
+      6000,
+      6000,
+      6000,
+      6000,
+      6000,
+      6000,
+      6000,
+      6000
+    ],
+    "missing_or_nonfinite": 0
+  },
+  "official_test": {
+    "shape": [
+      10000,
+      28,
+      28
+    ],
+    "dtype": "torch.uint8",
+    "label_shape": [
+      10000
+    ],
+    "pixel_min": 0,
+    "pixel_max": 255,
+    "class_counts": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "missing_or_nonfinite": 0
+  },
+  "train_split": {
+    "count": 55000,
+    "class_counts": [
+      5452,
+      5490,
+      5473,
+      5524,
+      5490,
+      5491,
+      5510,
+      5555,
+      5508,
+      5507
+    ]
+  },
+  "validation_split": {
+    "count": 5000,
+    "class_counts": [
+      548,
+      510,
+      527,
+      476,
+      510,
+      509,
+      490,
+      445,
+      492,
+      493
+    ]
+  },
+  "test_split": {
+    "count": 10000,
+    "class_counts": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1000
+    ]
+  },
+  "processed_sha256": "c2d3fb273c484bb83f0792582e29e827141c1c0734572d5211dd2c67c5a48239",
+  "split_index_overlap": 0,
+  "notes": "Official test kept separate. No rows deleted; no label relabeling or cross-split duplicate-image audit performed. Fixed Lab 03 normalization, no fitting on test data."
+}
